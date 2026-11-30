@@ -25,9 +25,8 @@
 		// "moduleDetection": "auto",                        /* Control what method is used to detect module-format JS files. */
 
 		/* Modules */
-		"module": "commonjs" /* Specify what module code is generated. */,
+		"module": "node16" /* Keep CommonJS output for this package and resolve package exports. */,
 		"rootDir": "./src" /* Keep emitted files under dist/ without the extra src/ prefix. */,
-		"moduleResolution": "node" /* Specify how TypeScript looks up a file from a given module specifier. */,
 		// "baseUrl": "./",                                  /* Specify the base directory to resolve non-relative module names. */
 		// "paths": {},                                      /* Specify a set of entries that re-map imports to additional lookup locations. */
 		// "rootDirs": [],                                   /* Allow multiple folders to be treated as one when resolving modules. */
@@ -103,7 +102,6 @@
 		// "allowUnreachableCode": true,                     /* Disable error reporting for unreachable code. */
 
 		/* Completeness */
-		"ignoreDeprecations": "6.0" /* Keep the legacy node resolver working on TS 6 until we migrate away from it. */,
 		// "skipDefaultLibCheck": true,                      /* Skip type checking .d.ts files that are included with the default lib. */
 		"skipLibCheck": true /* Skip type checking all .d.ts files. */
 	},
